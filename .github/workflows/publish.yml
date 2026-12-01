@@ -32,7 +32,7 @@ jobs:
         if: matrix.tool == 'civpulse-results-collector'
         run: bash .github/scripts/smoke-collector-container.sh "$IMAGE"
       - name: Scan before registry publication
-        uses: aquasecurity/trivy-action@8f28faec26515256b6d22074d1d2a8986f4cbd87
+        uses: aquasecurity/trivy-action@475ab18123c21804f6ef7a5d0f5c80d7f136cc78
         with:
           version: v0.76.1
           image-ref: ${{ env.IMAGE }}
